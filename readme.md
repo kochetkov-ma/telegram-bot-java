@@ -20,3 +20,7 @@ Java Telegram Bot Samples
 - [BrewcodeJavaGroupBot](src/main/java/ru/brewcode/bot/impl/group/BrewcodeJavaGroupBot.java) Quiz game with user score
 - [Main](src/main/java/ru/brewcode/bot/Main.java) Start current bot impl
 - [BotConstants](src/main/java/ru/brewcode/bot/BotConstants.java) Load token from gradle.properties (in .gitignore)
+
+---
+
+More from the author: [BrewPage](https://brewpage.app) — free instant hosting for HTML, Markdown and files · [Yasna](https://yasna.bot) — a personal AI assistant for work and family
